@@ -15,20 +15,20 @@
 ### Arrays & Strings (25 problems)
 
 #### Easy (8 problems)
-1. **[Two Sum](https://leetcode.com/problems/two-sum/)** - Find two numbers that add up to target
-2. **[Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)** - Maximum profit from stock prices
-3. **[Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)** - Check if array has duplicates
-4. **[Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)** - Kadane's algorithm
-5. **[Move Zeroes](https://leetcode.com/problems/move-zeroes/)** - Move all zeros to end
-6. **[Plus One](https://leetcode.com/problems/plus-one/)** - Add 1 to number represented as array
-7. **[Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)** - In-place removal
-8. **[Valid Anagram](https://leetcode.com/problems/valid-anagram/)** - Check if two strings are anagrams
+1. **[Two Sum](https://leetcode.com/problems/two-sum/)** - Find two numbers that add up to target  done
+2. **[Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)** - Maximum profit from stock prices  done
+3. **[Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)** - Check if array has duplicates  done
+4. **[Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)** - Kadane's algorithm  done
+5. **[Move Zeroes](https://leetcode.com/problems/move-zeroes/)** - Move all zeros to end  done
+6. **[Plus One](https://leetcode.com/problems/plus-one/)** - Add 1 to number represented as array  done
+7. **[Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)** - In-place removal  done
+8. **[Valid Anagram](https://leetcode.com/problems/valid-anagram/)** - Check if two strings are anagrams  done
 
 #### Medium (12 problems)
 9. **[3Sum](https://leetcode.com/problems/3sum/)** - Find triplets that sum to zero
-10. **[Container With Most Water](https://leetcode.com/problems/container-with-most-water/)** - Two pointer technique
+10. **[Container With Most Water](https://leetcode.com/problems/container-with-most-water/)** - Two pointer technique  done
 11. **[Group Anagrams](https://leetcode.com/problems/group-anagrams/)** - Group strings that are anagrams
-12. **[Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)** - Sliding window
+12. **[Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)** - Sliding window  done
 13. **[Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)** - Calculate product without division
 14. **[Rotate Array](https://leetcode.com/problems/rotate-array/)** - Rotate array by k positions
 15. **[Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)** - Set rows/columns to zero
